@@ -1,0 +1,39 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Build and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Local datasets and heavy artifacts
+data/
+*.zarr/
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Generated outputs
+outputs/
+results/
+results_*/
+checkpoints/
+checkpoints_*/
+loss*_curve.png
+
+# Generated media
+*.gif
+
+# OS files
+desktop.ini
